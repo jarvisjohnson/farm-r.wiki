@@ -1,1 +1,6 @@
-Welcome to the farm-r wiki!
+# Digital Ocean
+
+## MYSQL
+
+user: farm  
+password: farm
